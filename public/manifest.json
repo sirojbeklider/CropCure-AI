@@ -1,0 +1,12 @@
+{
+  "name": "CropCure AI",
+  "short_name": "CropCure",
+  "description": "O'simliklar salomatligini AI orqali diagnostika qilish",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#22c55e",
+  "orientation": "portrait-primary",
+  "icons": []
+}
+
